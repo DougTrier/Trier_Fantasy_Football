@@ -1,5 +1,178 @@
 [
   {
+    "timestamp": "2026-12-04T16:33:06.737Z",
+    "mode": "in-season",
+    "playerCount": 908,
+    "summary": {
+      "newPlayers": 1,
+      "teamChanges": 0,
+      "injuries": 15,
+      "returns": 2,
+      "practiceSquad": 0,
+      "depthShifts": 3,
+      "removed": 2
+    },
+    "highlights": {
+      "trades": [],
+      "injuries": [
+        {
+          "id": "421",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
+          "status": "Q",
+          "bodyPart": "Shoulder",
+          "notes": null
+        },
+        {
+          "id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Q",
+          "bodyPart": "Hip",
+          "notes": null
+        },
+        {
+          "id": "4144",
+          "name": "Jonnu Smith",
+          "position": "TE",
+          "team": "GB",
+          "status": "Q",
+          "bodyPart": "Lower Back",
+          "notes": null
+        },
+        {
+          "id": "4227",
+          "name": "Harrison Butker",
+          "position": "K",
+          "team": "KC",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "5846",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Groin",
+          "notes": null
+        },
+        {
+          "id": "6819",
+          "name": "Michael Pittman Jr.",
+          "position": "WR",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Foot",
+          "notes": null
+        },
+        {
+          "id": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "8138",
+          "name": "James Cook III",
+          "position": "RB",
+          "team": "BUF",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "8917",
+          "name": "KaVontae Turpin",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Q",
+          "bodyPart": "Toe",
+          "notes": null
+        },
+        {
+          "id": "11056",
+          "name": "Jared Wayne",
+          "position": "WR",
+          "team": "MIA",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Quadriceps",
+          "notes": null
+        },
+        {
+          "id": "13275",
+          "name": "Ty Simpson",
+          "position": "QB",
+          "team": "LAR",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "13320",
+          "name": "Zachariah Branch",
+          "position": "WR",
+          "team": "ATL",
+          "status": "Q",
+          "bodyPart": "Hamstring",
+          "notes": null
+        },
+        {
+          "id": "13404",
+          "name": "Garrett Nussmeier",
+          "position": "QB",
+          "team": "KC",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
+          "wasStatus": "Q"
+        }
+      ],
+      "rookies": [],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-03T09:38:43.257Z",
     "mode": "in-season",
     "playerCount": 909,
