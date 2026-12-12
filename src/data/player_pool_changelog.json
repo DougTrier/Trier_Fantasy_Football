@@ -1,5 +1,286 @@
 [
   {
+    "timestamp": "2026-12-12T00:59:56.043Z",
+    "mode": "in-season",
+    "playerCount": 913,
+    "summary": {
+      "newPlayers": 2,
+      "teamChanges": 0,
+      "injuries": 23,
+      "returns": 24,
+      "practiceSquad": 0,
+      "depthShifts": 6,
+      "removed": 1
+    },
+    "highlights": {
+      "trades": [],
+      "injuries": [
+        {
+          "id": "3161",
+          "name": "Carson Wentz",
+          "position": "QB",
+          "team": "MIN",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "4602",
+          "name": "Robert Tonyan",
+          "position": "TE",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Shoulder",
+          "notes": null
+        },
+        {
+          "id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Q",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "7531",
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Q",
+          "bodyPart": "Wrist",
+          "notes": null
+        },
+        {
+          "id": "7536",
+          "name": "Quintin Morris",
+          "position": "TE",
+          "team": "JAX",
+          "status": "Q",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "7571",
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "team": "BAL",
+          "status": "D",
+          "previousStatus": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "8168",
+          "name": "Skyy Moore",
+          "position": "WR",
+          "team": "GB",
+          "status": "O",
+          "bodyPart": "Ribs",
+          "notes": null
+        },
+        {
+          "id": "8489",
+          "name": "Drew Ogletree",
+          "position": "TE",
+          "team": "IND",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "9504",
+          "name": "Kayshon Boutte",
+          "position": "WR",
+          "team": "HOU",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Hip",
+          "notes": null
+        },
+        {
+          "id": "10220",
+          "name": "Will Mallory",
+          "position": "TE",
+          "team": "IND",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Hamstring",
+          "notes": null
+        },
+        {
+          "id": "10228",
+          "name": "Charlie Jones",
+          "position": "WR",
+          "team": "NYG",
+          "status": "O",
+          "bodyPart": "Undisclosed",
+          "notes": null
+        },
+        {
+          "id": "11647",
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "team": "LAC",
+          "status": "O",
+          "previousStatus": "D",
+          "bodyPart": "Knee - MCL",
+          "notes": "Sprain"
+        },
+        {
+          "id": "11650",
+          "name": "Luke McCaffrey",
+          "position": "WR",
+          "team": "WAS",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Neck",
+          "notes": "Stinger"
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
+          "status": "D",
+          "previousStatus": "Q",
+          "bodyPart": "Ankle",
+          "notes": "Soreness"
+        },
+        {
+          "id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "12547",
+          "name": "Kyle Williams",
+          "position": "WR",
+          "team": "NE",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "12700",
+          "name": "Gavin Bartholomew",
+          "position": "TE",
+          "team": "MIN",
+          "status": "O",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "12775",
+          "name": "Max Brosmer",
+          "position": "QB",
+          "team": "MIN",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "12860",
+          "name": "Theo Wease Jr.",
+          "position": "WR",
+          "team": "LAC",
+          "status": "Q",
+          "bodyPart": "Groin",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "421",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4033",
+          "name": "David Njoku",
+          "position": "TE",
+          "team": "LAC",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4995",
+          "name": "Ian Thomas",
+          "position": "TE",
+          "team": "LV",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6783",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7596",
+          "name": "Elijah Moore",
+          "position": "WR",
+          "team": "PHI",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "team": "ATL",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "wasStatus": "Q"
+        }
+      ],
+      "rookies": [],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-09T22:57:57.787Z",
     "mode": "in-season",
     "playerCount": 912,
