@@ -1,5 +1,314 @@
 [
   {
+    "timestamp": "2026-12-16T18:33:07.853Z",
+    "mode": "in-season",
+    "playerCount": 916,
+    "summary": {
+      "newPlayers": 9,
+      "teamChanges": 0,
+      "injuries": 35,
+      "returns": 45,
+      "practiceSquad": 0,
+      "depthShifts": 2,
+      "removed": 6
+    },
+    "highlights": {
+      "trades": [],
+      "injuries": [
+        {
+          "id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "2750",
+          "name": "DeAndre Carter",
+          "position": "WR",
+          "team": "DET",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Abdomen",
+          "notes": null
+        },
+        {
+          "id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Shoulder",
+          "notes": "Soreness"
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Shoulder",
+          "notes": null
+        },
+        {
+          "id": "6012",
+          "name": "Travis Homer",
+          "position": "RB",
+          "team": "PIT",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "6451",
+          "name": "Stephen Carlson",
+          "position": "TE",
+          "team": "CHI",
+          "status": "IR",
+          "previousStatus": "O",
+          "bodyPart": "Knee - ACL",
+          "notes": "Surgery"
+        },
+        {
+          "id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "status": "Q",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "7571",
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "team": "BAL",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "8110",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "team": "DAL",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Knee - MCL",
+          "notes": "Sprain"
+        },
+        {
+          "id": "8122",
+          "name": "Zonovan Knight",
+          "position": "RB",
+          "team": "ARI",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Back",
+          "notes": null
+        },
+        {
+          "id": "8168",
+          "name": "Skyy Moore",
+          "position": "WR",
+          "team": "GB",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Ribs",
+          "notes": null
+        },
+        {
+          "id": "8676",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Q",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "8917",
+          "name": "KaVontae Turpin",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Toe",
+          "notes": null
+        },
+        {
+          "id": "9221",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Ankle",
+          "notes": "Sprain"
+        },
+        {
+          "id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Shoulder - AC Joint",
+          "notes": "Sprain"
+        },
+        {
+          "id": "9504",
+          "name": "Kayshon Boutte",
+          "position": "WR",
+          "team": "HOU",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Hip",
+          "notes": null
+        },
+        {
+          "id": "10220",
+          "name": "Will Mallory",
+          "position": "TE",
+          "team": "IND",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Hamstring",
+          "notes": null
+        },
+        {
+          "id": "10225",
+          "name": "Jonathan Mingo",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "11506",
+          "name": "Jalen Cropper",
+          "position": "WR",
+          "team": "NO",
+          "status": "Q",
+          "previousStatus": "O",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "status": "Q",
+          "bodyPart": "Ankle",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "1737",
+          "name": "Case Keenum",
+          "position": "QB",
+          "team": "CHI",
+          "wasStatus": "O"
+        },
+        {
+          "id": "2197",
+          "name": "Brandin Cooks",
+          "position": "WR",
+          "team": "SF",
+          "wasStatus": "O"
+        },
+        {
+          "id": "3161",
+          "name": "Carson Wentz",
+          "position": "QB",
+          "team": "MIN",
+          "wasStatus": "O"
+        },
+        {
+          "id": "4227",
+          "name": "Harrison Butker",
+          "position": "K",
+          "team": "KC",
+          "wasStatus": "O"
+        },
+        {
+          "id": "4351",
+          "name": "Tim Patrick",
+          "position": "WR",
+          "team": "NYJ",
+          "wasStatus": "O"
+        },
+        {
+          "id": "4464",
+          "name": "Nick Mullens",
+          "position": "QB",
+          "team": "SEA",
+          "wasStatus": "O"
+        },
+        {
+          "id": "6111",
+          "name": "Jake Browning",
+          "position": "QB",
+          "team": "LAC",
+          "wasStatus": "O"
+        },
+        {
+          "id": "6185",
+          "name": "Easton Stick",
+          "position": "QB",
+          "team": "TB",
+          "wasStatus": "O"
+        },
+        {
+          "id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "wasStatus": "O"
+        },
+        {
+          "id": "7568",
+          "name": "Brevin Jordan",
+          "position": "TE",
+          "team": "HOU",
+          "wasStatus": "O"
+        }
+      ],
+      "rookies": [
+        {
+          "id": "13357",
+          "name": "Lance Mason",
+          "position": "TE",
+          "team": "NE",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        },
+        {
+          "id": "13923",
+          "name": "Joshua Pitsenberger",
+          "position": "RB",
+          "team": "HOU",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        }
+      ],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-15T04:17:01.086Z",
     "mode": "in-season",
     "playerCount": 913,
