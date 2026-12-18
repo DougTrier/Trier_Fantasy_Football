@@ -1,5 +1,301 @@
 [
   {
+    "timestamp": "2026-12-18T14:32:02.514Z",
+    "mode": "in-season",
+    "playerCount": 918,
+    "summary": {
+      "newPlayers": 3,
+      "teamChanges": 1,
+      "injuries": 41,
+      "returns": 14,
+      "practiceSquad": 0,
+      "depthShifts": 19,
+      "removed": 1
+    },
+    "highlights": {
+      "trades": [
+        {
+          "id": "13827",
+          "name": "Tanner Arkin",
+          "position": "TE",
+          "from": "NE",
+          "to": "GB",
+          "status": "Active"
+        }
+      ],
+      "injuries": [
+        {
+          "id": "1945",
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Back",
+          "notes": null
+        },
+        {
+          "id": "2197",
+          "name": "Brandin Cooks",
+          "position": "WR",
+          "team": "SF",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Achilles",
+          "notes": "Tendinitis"
+        },
+        {
+          "id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR",
+          "status": "D",
+          "previousStatus": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "4035",
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "status": "Q",
+          "bodyPart": "Hip",
+          "notes": null
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Shoulder",
+          "notes": null
+        },
+        {
+          "id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "status": "Q",
+          "bodyPart": "Finger",
+          "notes": null
+        },
+        {
+          "id": "6012",
+          "name": "Travis Homer",
+          "position": "RB",
+          "team": "PIT",
+          "status": "IR",
+          "previousStatus": "Q",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "6111",
+          "name": "Jake Browning",
+          "position": "QB",
+          "team": "LAC",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "status": "Q",
+          "bodyPart": "Ribs",
+          "notes": null
+        },
+        {
+          "id": "6803",
+          "name": "Brandon Aiyuk",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Q",
+          "bodyPart": "Undisclosed",
+          "notes": null
+        },
+        {
+          "id": "7204",
+          "name": "Reggie Gilliam",
+          "position": "RB",
+          "team": "NE",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "7531",
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Q",
+          "bodyPart": "Wrist",
+          "notes": null
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "status": "Q",
+          "bodyPart": "Foot",
+          "notes": null
+        },
+        {
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "8172",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA",
+          "status": "Q",
+          "bodyPart": "Ankle",
+          "notes": null
+        },
+        {
+          "id": "8180",
+          "name": "Jalen Nailor",
+          "position": "WR",
+          "team": "LV",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "8181",
+          "name": "Connor Heyward",
+          "position": "RB",
+          "team": "LV",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "4033",
+          "name": "David Njoku",
+          "position": "TE",
+          "team": "LAC",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "team": "KC",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6427",
+          "name": "Ashton Dulin",
+          "position": "WR",
+          "team": "IND",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6786",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7527",
+          "name": "Mac Jones",
+          "position": "QB",
+          "team": "SF",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7571",
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "team": "BAL",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8676",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8861",
+          "name": "Irvin Charles",
+          "position": "WR",
+          "team": "SEA",
+          "wasStatus": "Q"
+        }
+      ],
+      "rookies": [
+        {
+          "id": "13312",
+          "name": "Josh Kattus",
+          "position": "TE",
+          "team": "MIN",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        }
+      ],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-16T18:33:07.853Z",
     "mode": "in-season",
     "playerCount": 916,
