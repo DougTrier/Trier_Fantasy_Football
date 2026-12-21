@@ -1,5 +1,294 @@
 [
   {
+    "timestamp": "2026-12-21T17:25:45.651Z",
+    "mode": "in-season",
+    "playerCount": 918,
+    "summary": {
+      "newPlayers": 3,
+      "teamChanges": 0,
+      "injuries": 83,
+      "returns": 35,
+      "practiceSquad": 0,
+      "depthShifts": 15,
+      "removed": 3
+    },
+    "highlights": {
+      "trades": [],
+      "injuries": [
+        {
+          "id": "260",
+          "name": "Josh Johnson",
+          "position": "QB",
+          "team": "ARI",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "1737",
+          "name": "Case Keenum",
+          "position": "QB",
+          "team": "CHI",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "1945",
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Back",
+          "notes": null
+        },
+        {
+          "id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR",
+          "status": "O",
+          "previousStatus": "D",
+          "bodyPart": "Knee",
+          "notes": "Soreness"
+        },
+        {
+          "id": "2750",
+          "name": "DeAndre Carter",
+          "position": "WR",
+          "team": "DET",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Abdomen",
+          "notes": null
+        },
+        {
+          "id": "3161",
+          "name": "Carson Wentz",
+          "position": "QB",
+          "team": "MIN",
+          "status": "O",
+          "bodyPart": "Back",
+          "notes": "Spasms"
+        },
+        {
+          "id": "4351",
+          "name": "Tim Patrick",
+          "position": "WR",
+          "team": "NYJ",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "4464",
+          "name": "Nick Mullens",
+          "position": "QB",
+          "team": "SEA",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "status": "O",
+          "bodyPart": "Shoulder",
+          "notes": "Stinger"
+        },
+        {
+          "id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Hamstring",
+          "notes": null
+        },
+        {
+          "id": "5938",
+          "name": "Lil'Jordan Humphrey",
+          "position": "WR",
+          "team": "DEN",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "team": "BAL",
+          "status": "Q",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "6185",
+          "name": "Easton Stick",
+          "position": "QB",
+          "team": "TB",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "6271",
+          "name": "Olamide Zaccheaus",
+          "position": "WR",
+          "team": "ATL",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "6798",
+          "name": "Jalen Reagor",
+          "position": "WR",
+          "team": "MIA",
+          "status": "Q",
+          "bodyPart": "Groin",
+          "notes": null
+        },
+        {
+          "id": "6918",
+          "name": "Salvon Ahmed",
+          "position": "RB",
+          "team": "CHI",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "7090",
+          "name": "Darnell Mooney",
+          "position": "WR",
+          "team": "NYG",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "status": "Q",
+          "bodyPart": "Back",
+          "notes": null
+        },
+        {
+          "id": "7531",
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "team": "CAR",
+          "status": "IR",
+          "previousStatus": "Q",
+          "bodyPart": "Wrist",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "4035",
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6803",
+          "name": "Brandon Aiyuk",
+          "position": "WR",
+          "team": "WAS",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7204",
+          "name": "Reggie Gilliam",
+          "position": "RB",
+          "team": "NE",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8122",
+          "name": "Zonovan Knight",
+          "position": "RB",
+          "team": "ARI",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL",
+          "wasStatus": "IR"
+        }
+      ],
+      "rookies": [
+        {
+          "id": "13712",
+          "name": "Hayden Large",
+          "position": "TE",
+          "team": "CHI",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        }
+      ],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-18T14:32:02.514Z",
     "mode": "in-season",
     "playerCount": 918,
