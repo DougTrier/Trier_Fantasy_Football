@@ -1,5 +1,333 @@
 [
   {
+    "timestamp": "2026-12-25T15:21:38.432Z",
+    "mode": "in-season",
+    "playerCount": 919,
+    "summary": {
+      "newPlayers": 5,
+      "teamChanges": 2,
+      "injuries": 32,
+      "returns": 15,
+      "practiceSquad": 0,
+      "depthShifts": 9,
+      "removed": 5
+    },
+    "highlights": {
+      "trades": [
+        {
+          "id": "12045",
+          "name": "Jack Westover",
+          "position": "TE",
+          "from": "WAS",
+          "to": "NE",
+          "status": "Active"
+        },
+        {
+          "id": "13292",
+          "name": "Lake McRee",
+          "position": "TE",
+          "from": "PIT",
+          "to": "ARI",
+          "status": "Active"
+        }
+      ],
+      "injuries": [
+        {
+          "id": "3048",
+          "name": "Chris Manhertz",
+          "position": "TE",
+          "team": "NYG",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "status": "IR",
+          "previousStatus": "Q",
+          "bodyPart": "Neck",
+          "notes": "Stinger"
+        },
+        {
+          "id": "6798",
+          "name": "Jalen Reagor",
+          "position": "WR",
+          "team": "MIA",
+          "status": "D",
+          "previousStatus": "Q",
+          "bodyPart": "Groin",
+          "notes": null
+        },
+        {
+          "id": "7204",
+          "name": "Reggie Gilliam",
+          "position": "RB",
+          "team": "NE",
+          "status": "D",
+          "previousStatus": "Q",
+          "bodyPart": "Wrist",
+          "notes": null
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "status": "Q",
+          "bodyPart": "Foot",
+          "notes": null
+        },
+        {
+          "id": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "8110",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "team": "DAL",
+          "status": "IR",
+          "previousStatus": "Q",
+          "bodyPart": "Knee - MCL",
+          "notes": "Surgery"
+        },
+        {
+          "id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS",
+          "status": "O",
+          "previousStatus": "D",
+          "bodyPart": "Quadriceps",
+          "notes": null
+        },
+        {
+          "id": "8145",
+          "name": "Jeremy Ruckert",
+          "position": "TE",
+          "team": "NYJ",
+          "status": "Q",
+          "bodyPart": "Elbow",
+          "notes": null
+        },
+        {
+          "id": "8177",
+          "name": "Grant Calcaterra",
+          "position": "TE",
+          "team": "PHI",
+          "status": "O",
+          "bodyPart": "Coach's Decision",
+          "notes": null
+        },
+        {
+          "id": "8861",
+          "name": "Irvin Charles",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Q",
+          "bodyPart": "Ribs",
+          "notes": null
+        },
+        {
+          "id": "9482",
+          "name": "Michael Mayer",
+          "position": "TE",
+          "team": "LV",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "9502",
+          "name": "Tank Dell",
+          "position": "WR",
+          "team": "HOU",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Abdomen",
+          "notes": null
+        },
+        {
+          "id": "9753",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "team": "NE",
+          "status": "Q",
+          "bodyPart": "Chest",
+          "notes": null
+        },
+        {
+          "id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI",
+          "status": "IR",
+          "previousStatus": "D",
+          "bodyPart": "Ankle",
+          "notes": "Sprain"
+        },
+        {
+          "id": "11577",
+          "name": "Will Shipley",
+          "position": "RB",
+          "team": "PHI",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Oblique",
+          "notes": null
+        },
+        {
+          "id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "status": "D",
+          "previousStatus": "Q",
+          "bodyPart": "Personal",
+          "notes": null
+        },
+        {
+          "id": "11617",
+          "name": "Malachi Corley",
+          "position": "WR",
+          "team": "CLE",
+          "status": "Q",
+          "bodyPart": "Quadriceps",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "1945",
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "3161",
+          "name": "Carson Wentz",
+          "position": "QB",
+          "team": "MIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "4199",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8167",
+          "name": "Christian Watson",
+          "position": "WR",
+          "team": "GB",
+          "wasStatus": "Q"
+        }
+      ],
+      "rookies": [
+        {
+          "id": "13287",
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "team": "ARI",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        },
+        {
+          "id": "13430",
+          "name": "RJ Maryland",
+          "position": "TE",
+          "team": "PIT",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        },
+        {
+          "id": "14041",
+          "name": "Anderson Castle",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        }
+      ],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-23T15:22:25.586Z",
     "mode": "in-season",
     "playerCount": 919,
