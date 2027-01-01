@@ -1,5 +1,282 @@
 [
   {
+    "timestamp": "2027-01-01T16:13:52.047Z",
+    "mode": "in-season",
+    "playerCount": 923,
+    "summary": {
+      "newPlayers": 5,
+      "teamChanges": 1,
+      "injuries": 28,
+      "returns": 6,
+      "practiceSquad": 0,
+      "depthShifts": 13,
+      "removed": 6
+    },
+    "highlights": {
+      "trades": [
+        {
+          "id": "13313",
+          "name": "Emmanuel Henderson Jr.",
+          "position": "WR",
+          "from": "SEA",
+          "to": "PHI",
+          "status": "Active"
+        }
+      ],
+      "injuries": [
+        {
+          "id": "1945",
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF",
+          "status": "D",
+          "bodyPart": "Abdomen",
+          "notes": null
+        },
+        {
+          "id": "4602",
+          "name": "Robert Tonyan",
+          "position": "TE",
+          "team": "PIT",
+          "status": "Q",
+          "bodyPart": "Hip",
+          "notes": null
+        },
+        {
+          "id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "status": "Q",
+          "bodyPart": "Quadriceps",
+          "notes": null
+        },
+        {
+          "id": "5906",
+          "name": "Dawson Knox",
+          "position": "TE",
+          "team": "BUF",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "6803",
+          "name": "Brandon Aiyuk",
+          "position": "WR",
+          "team": "WAS",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Lower Body",
+          "notes": null
+        },
+        {
+          "id": "6931",
+          "name": "DeeJay Dallas",
+          "position": "RB",
+          "team": "MIN",
+          "status": "Q",
+          "bodyPart": "Chest",
+          "notes": null
+        },
+        {
+          "id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "status": "Q",
+          "bodyPart": "Calf",
+          "notes": null
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "status": "Q",
+          "bodyPart": "Foot",
+          "notes": null
+        },
+        {
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Quadriceps",
+          "notes": null
+        },
+        {
+          "id": "8207",
+          "name": "Tyler Goodson",
+          "position": "RB",
+          "team": "DAL",
+          "status": "Q",
+          "bodyPart": "Knee",
+          "notes": null
+        },
+        {
+          "id": "10225",
+          "name": "Jonathan Mingo",
+          "position": "WR",
+          "team": "DAL",
+          "status": "IR",
+          "bodyPart": "Ankle",
+          "notes": "Surgery"
+        },
+        {
+          "id": "10857",
+          "name": "Stetson Bennett IV",
+          "position": "QB",
+          "team": "LAR",
+          "status": "SUS",
+          "bodyPart": "Suspension",
+          "notes": null
+        },
+        {
+          "id": "10871",
+          "name": "Luke Schoonmaker",
+          "position": "TE",
+          "team": "DAL",
+          "status": "IR",
+          "previousStatus": "O",
+          "bodyPart": "Ankle",
+          "notes": "Sprain"
+        },
+        {
+          "id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "team": "NE",
+          "status": "Q",
+          "bodyPart": "Chest",
+          "notes": null
+        },
+        {
+          "id": "11320",
+          "name": "Nikko Remigio",
+          "position": "WR",
+          "team": "HOU",
+          "status": "Q",
+          "bodyPart": "Concussion",
+          "notes": null
+        },
+        {
+          "id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "status": "Q",
+          "bodyPart": "Illness",
+          "notes": null
+        },
+        {
+          "id": "11624",
+          "name": "Xavier Worthy",
+          "position": "WR",
+          "team": "KC",
+          "status": "O",
+          "previousStatus": "Q",
+          "bodyPart": "Shoulder",
+          "notes": null
+        }
+      ],
+      "returns": [
+        {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "6798",
+          "name": "Jalen Reagor",
+          "position": "WR",
+          "team": "MIA",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX",
+          "wasStatus": "Q"
+        },
+        {
+          "id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "wasStatus": "Q"
+        }
+      ],
+      "rookies": [
+        {
+          "id": "13898",
+          "name": "Corey Rucker",
+          "position": "WR",
+          "team": "PHI",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        },
+        {
+          "id": "13904",
+          "name": "Jacob De Jesus",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Active",
+          "yearsExp": 0,
+          "isRookie": true
+        }
+      ],
+      "promoted": []
+    }
+  },
+  {
     "timestamp": "2026-12-30T15:42:53.821Z",
     "mode": "in-season",
     "playerCount": 924,
